@@ -1,0 +1,215 @@
+.footer {
+  background: $color-dark;
+  border-top: 1px solid $color-border;
+
+  &__top {
+    padding: $spacing-3xl 0 $spacing-2xl;
+  }
+
+  &__grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: $spacing-2xl;
+
+    @media (max-width: $bp-lg) {
+      grid-template-columns: 1fr 1fr;
+      gap: $spacing-xl;
+    }
+
+    @media (max-width: $bp-md) {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    margin-bottom: $spacing-md;
+
+    img {
+      width: 50px;
+      height: 50px;
+      object-fit: contain;
+    }
+
+    div {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: $font-accent;
+      font-size: 1rem;
+      letter-spacing: 0.15em;
+      background: $gradient-gold;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .brand-sub {
+      font-family: $font-body;
+      font-size: 0.55rem;
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      color: $color-gray;
+    }
+  }
+
+  &__brand {
+    p {
+      font-size: 0.88rem;
+      color: $color-text-muted;
+      line-height: 1.8;
+      margin-bottom: $spacing-md;
+    }
+  }
+
+  &__social {
+    display: flex;
+    gap: 0.75rem;
+
+    a {
+      width: 38px;
+      height: 38px;
+      border: 1px solid $color-border;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: $color-gray;
+      font-size: 0.95rem;
+      transition: all $transition-base;
+
+      &:hover {
+        border-color: $color-gold;
+        color: $color-gold;
+        background: rgba($color-gold, 0.1);
+      }
+    }
+  }
+
+  &__links {
+    h4 {
+      font-family: $font-accent;
+      font-size: 0.72rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: $color-gold;
+      margin-bottom: $spacing-md;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid $color-border;
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+
+      a {
+        font-size: 0.88rem;
+        color: $color-text-muted;
+        transition: color $transition-base;
+        display: flex;
+        align-items: center;
+        gap: 0.4rem;
+
+        &::before {
+          content: '—';
+          font-size: 0.6rem;
+          color: $color-gold-dark;
+          opacity: 0;
+          transform: translateX(-4px);
+          transition: all $transition-base;
+        }
+
+        &:hover {
+          color: $color-gold-light;
+          padding-left: 4px;
+
+          &::before {
+            opacity: 1;
+            transform: translateX(0);
+          }
+        }
+      }
+    }
+  }
+
+  &__contact {
+    h4 {
+      font-family: $font-accent;
+      font-size: 0.72rem;
+      letter-spacing: 0.3em;
+      text-transform: uppercase;
+      color: $color-gold;
+      margin-bottom: $spacing-md;
+      padding-bottom: 0.75rem;
+      border-bottom: 1px solid $color-border;
+    }
+
+    ul {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+
+      li {
+        display: flex;
+        align-items: flex-start;
+        gap: 0.75rem;
+        font-size: 0.88rem;
+        color: $color-text-muted;
+        line-height: 1.5;
+
+        svg {
+          color: $color-gold;
+          flex-shrink: 0;
+          margin-top: 2px;
+        }
+
+        a {
+          color: $color-text-muted;
+          transition: color $transition-base;
+
+          &:hover {
+            color: $color-gold;
+          }
+        }
+      }
+    }
+  }
+
+  &__bottom {
+    border-top: 1px solid $color-border;
+    padding: $spacing-md 0;
+
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: $spacing-sm;
+    }
+
+    p {
+      font-size: 0.78rem;
+      color: $color-text-muted;
+    }
+  }
+
+  &__bottom-links {
+    display: flex;
+    gap: $spacing-md;
+
+    a {
+      font-size: 0.78rem;
+      color: $color-text-muted;
+      transition: color $transition-base;
+
+      &:hover {
+        color: $color-gold;
+      }
+    }
+  }
+}

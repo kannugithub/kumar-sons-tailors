@@ -1,0 +1,136 @@
+@import '../Services/ServicesPage.scss';
+@import '../Booking/BookingPage.scss';
+
+.contact-page {
+  padding-top: 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: $spacing-2xl;
+  align-items: start;
+
+  @media (max-width: $bp-lg) {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-info {
+  .section-title em {
+    font-style: italic;
+    font-family: $font-subheading;
+    background: $gradient-gold;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  margin-bottom: $spacing-xl;
+}
+
+.contact-detail {
+  display: flex;
+  gap: $spacing-sm;
+  align-items: flex-start;
+
+  &__icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: rgba($color-gold, 0.1);
+    border: 1px solid rgba($color-gold, 0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $color-gold;
+    flex-shrink: 0;
+  }
+
+  &__label {
+    font-family: $font-accent;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: $color-gold;
+    display: block;
+    margin-bottom: 0.2rem;
+  }
+
+  &__value {
+    font-size: 0.88rem;
+    color: $color-text-secondary;
+    line-height: 1.5;
+    transition: color $transition-base;
+
+    &:hover {
+      color: $color-gold;
+    }
+  }
+}
+
+.contact-social {
+  margin-bottom: $spacing-lg;
+
+  h4 {
+    font-family: $font-accent;
+    font-size: 0.68rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: $color-gold;
+    margin-bottom: $spacing-sm;
+  }
+}
+
+.social-links {
+  display: flex;
+  gap: 0.6rem;
+
+  a {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    border: 1px solid $color-border;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: $color-gray;
+    font-size: 1rem;
+    transition: all $transition-base;
+
+    &:hover {
+      border-color: $color-gold;
+      color: $color-gold;
+      background: rgba($color-gold, 0.1);
+    }
+  }
+}
+
+.contact-map {
+  border-radius: $radius-md;
+  overflow: hidden;
+  border: 1px solid $color-border;
+}
+
+.contact-form-wrapper {
+  position: sticky;
+  top: 100px;
+}
+
+.contact-form {
+  background: $color-dark-2;
+  border: 1px solid $color-border;
+  border-radius: $radius-lg;
+  padding: $spacing-xl;
+
+  h3 {
+    font-family: $font-heading;
+    font-size: 1.5rem;
+    color: $color-white;
+  }
+}

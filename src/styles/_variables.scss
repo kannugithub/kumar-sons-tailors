@@ -1,0 +1,100 @@
+// ============================================
+// KUMAR SONS TAILORS - Global Color Variables
+// ============================================
+
+// Primary Color Palette
+$color-black: #0a0a0a;
+$color-dark: #111111;
+$color-dark-2: #1a1a1a;
+$color-dark-3: #222222;
+$color-charcoal: #2d2d2d;
+
+// Gold Palette
+$color-gold: #c9a84c;
+$color-gold-light: #e8c96a;
+$color-gold-dark: #9a7a2e;
+$color-gold-bright: #f5d478;
+$color-gold-muted: #8a7040;
+
+// Blue Palette
+$color-blue: #1a3a6b;
+$color-blue-light: #2855a0;
+$color-blue-bright: #3468c0;
+$color-blue-dark: #0d1f3d;
+
+// Neutral Palette
+$color-white: #ffffff;
+$color-cream: #f8f4ec;
+$color-cream-dark: #e8e0d0;
+$color-light-gray: #f0ebe3;
+$color-gray: #888888;
+$color-gray-light: #cccccc;
+$color-gray-dark: #555555;
+
+// Semantic Colors
+$color-primary: $color-gold;
+$color-primary-light: $color-gold-light;
+$color-primary-dark: $color-gold-dark;
+$color-secondary: $color-blue;
+$color-secondary-light: $color-blue-light;
+$color-bg-dark: $color-black;
+$color-bg-card: $color-dark-2;
+$color-bg-section: $color-dark-3;
+$color-text-primary: $color-white;
+$color-text-secondary: $color-gray-light;
+$color-text-muted: $color-gray;
+$color-accent: $color-gold;
+$color-border: rgba($color-gold, 0.2);
+$color-border-hover: rgba($color-gold, 0.6);
+
+// Typography
+$font-heading: 'Playfair Display', Georgia, serif;
+$font-subheading: 'Cormorant Garamond', 'Times New Roman', serif;
+$font-body: 'Jost', 'Segoe UI', sans-serif;
+$font-accent: 'Cinzel', 'Times New Roman', serif;
+
+// Spacing
+$spacing-xs: 0.5rem;
+$spacing-sm: 1rem;
+$spacing-md: 1.5rem;
+$spacing-lg: 2rem;
+$spacing-xl: 3rem;
+$spacing-2xl: 5rem;
+$spacing-3xl: 8rem;
+
+// Breakpoints
+$bp-sm: 576px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1280px;
+$bp-2xl: 1536px;
+
+// Transitions
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.5s ease;
+$transition-luxury: 0.6s cubic-bezier(0.22, 0.61, 0.36, 1);
+
+// Shadows
+$shadow-gold: 0 0 20px rgba($color-gold, 0.3);
+$shadow-gold-strong: 0 0 40px rgba($color-gold, 0.5);
+$shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
+$shadow-nav: 0 2px 20px rgba(0, 0, 0, 0.8);
+
+// Gradients (as variables for reuse)
+$gradient-gold: linear-gradient(135deg, $color-gold-dark, $color-gold-bright, $color-gold-dark);
+$gradient-dark: linear-gradient(135deg, $color-black, $color-dark-2);
+$gradient-hero: linear-gradient(to bottom, rgba($color-black, 0.6), rgba($color-black, 0.85));
+$gradient-card: linear-gradient(to bottom, transparent 40%, rgba($color-black, 0.95));
+
+// Border Radius
+$radius-sm: 4px;
+$radius-md: 8px;
+$radius-lg: 16px;
+$radius-xl: 24px;
+$radius-pill: 100px;
+
+// Z-index
+$z-nav: 1000;
+$z-modal: 2000;
+$z-toast: 3000;

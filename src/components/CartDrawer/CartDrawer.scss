@@ -1,0 +1,236 @@
+.cart-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba($color-black, 0.7);
+  z-index: $z-modal - 1;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity $transition-luxury;
+  backdrop-filter: blur(4px);
+
+  &.open {
+    opacity: 1;
+    pointer-events: all;
+  }
+}
+
+.cart-drawer {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 400px;
+  max-width: 95vw;
+  background: $color-dark;
+  border-left: 1px solid $color-border;
+  z-index: $z-modal;
+  transform: translateX(100%);
+  transition: transform $transition-luxury;
+  display: flex;
+  flex-direction: column;
+
+  &.open {
+    transform: translateX(0);
+  }
+
+  &__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    padding: $spacing-lg;
+    border-bottom: 1px solid $color-border;
+
+    h3 {
+      font-family: $font-heading;
+      font-size: 1.5rem;
+      font-weight: 600;
+    }
+  }
+
+  &__close {
+    background: transparent;
+    color: $color-gray;
+    padding: 0.4rem;
+    border: 1px solid $color-border;
+    border-radius: $radius-sm;
+    transition: all $transition-base;
+    line-height: 0;
+
+    &:hover {
+      color: $color-white;
+      border-color: $color-gray;
+    }
+  }
+
+  &__items {
+    flex: 1;
+    overflow-y: auto;
+    padding: $spacing-md;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-md;
+  }
+
+  &__empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    text-align: center;
+    gap: 0.75rem;
+
+    .empty-icon {
+      font-size: 3rem;
+      opacity: 0.5;
+    }
+
+    p {
+      font-family: $font-heading;
+      font-size: 1.2rem;
+      color: $color-white;
+    }
+
+    span {
+      font-size: 0.85rem;
+      color: $color-text-muted;
+      max-width: 200px;
+    }
+  }
+
+  &__footer {
+    padding: $spacing-md $spacing-lg;
+    border-top: 1px solid $color-border;
+    display: flex;
+    flex-direction: column;
+    gap: $spacing-sm;
+  }
+
+  &__total {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.75rem 0;
+
+    span {
+      font-family: $font-accent;
+      font-size: 0.8rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: $color-text-secondary;
+    }
+
+    .total-amount {
+      font-family: $font-heading;
+      font-size: 1.5rem;
+      color: $color-gold;
+      letter-spacing: 0;
+      text-transform: none;
+    }
+  }
+
+  &__note {
+    font-size: 0.72rem;
+    color: $color-text-muted;
+    text-align: center;
+    line-height: 1.5;
+  }
+}
+
+.cart-item {
+  display: flex;
+  gap: $spacing-sm;
+  align-items: center;
+  padding: $spacing-sm;
+  background: $color-dark-2;
+  border: 1px solid $color-border;
+  border-radius: $radius-md;
+  transition: border-color $transition-base;
+
+  &:hover {
+    border-color: $color-border-hover;
+  }
+
+  &__image {
+    width: 70px;
+    height: 70px;
+    border-radius: $radius-sm;
+    overflow: hidden;
+    flex-shrink: 0;
+
+    img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+  }
+
+  &__info {
+    flex: 1;
+    min-width: 0;
+
+    h4 {
+      font-family: $font-subheading;
+      font-size: 0.95rem;
+      margin-bottom: 0.25rem;
+      color: $color-white;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+  }
+
+  &__price {
+    font-family: $font-accent;
+    font-size: 0.8rem;
+    color: $color-gold;
+    margin-bottom: 0.5rem;
+    letter-spacing: 0.05em;
+  }
+
+  &__qty {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    button {
+      background: $color-dark-3;
+      color: $color-white;
+      border: 1px solid $color-border;
+      width: 24px;
+      height: 24px;
+      border-radius: $radius-sm;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all $transition-fast;
+      line-height: 0;
+
+      &:hover {
+        border-color: $color-gold;
+        color: $color-gold;
+      }
+    }
+
+    span {
+      font-family: $font-accent;
+      font-size: 0.85rem;
+      min-width: 20px;
+      text-align: center;
+    }
+  }
+
+  &__remove {
+    background: transparent;
+    color: $color-gray;
+    padding: 0.3rem;
+    border: none;
+    transition: color $transition-base;
+    line-height: 0;
+    flex-shrink: 0;
+
+    &:hover {
+      color: #e55;
+    }
+  }
+}
