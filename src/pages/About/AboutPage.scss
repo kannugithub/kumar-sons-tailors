@@ -1,4 +1,4 @@
-@import '../Services/ServicesPage.scss';
+@import "../Services/ServicesPage.scss";
 
 .about-page {
   padding-top: 0;
@@ -52,10 +52,14 @@
     }
 
     &::after {
-      content: '';
+      content: "";
       position: absolute;
       inset: 0;
-      background: linear-gradient(to top, rgba($color-black, 0.4), transparent 50%);
+      background: linear-gradient(
+        to top,
+        rgba($color-black, 0.4),
+        transparent 50%
+      );
     }
   }
 
@@ -114,14 +118,20 @@
   margin: 0 auto;
 
   &::before {
-    content: '';
+    content: "";
     position: absolute;
     left: 50%;
     transform: translateX(-50%);
     top: 0;
     bottom: 0;
     width: 1px;
-    background: linear-gradient(to bottom, transparent, $color-gold, $color-gold, transparent);
+    background: linear-gradient(
+      to bottom,
+      transparent,
+      $color-gold,
+      $color-gold,
+      transparent
+    );
 
     @media (max-width: $bp-md) {
       left: 20px;
@@ -151,7 +161,8 @@
   &__content {
     max-width: 380px;
     padding: $spacing-md;
-    background: $color-dark-2;
+    // background: $color-dark-2;
+    background: #fff;
     border: 1px solid $color-border;
     border-radius: $radius-md;
     transition: all $transition-base;
@@ -230,7 +241,8 @@
 .team-card {
   text-align: center;
   padding: $spacing-xl $spacing-md;
-  background: $color-dark-2;
+  // background: $color-dark-2;
+  background: #fff;
   border: 1px solid $color-border;
   border-radius: $radius-md;
   transition: all $transition-luxury;
@@ -297,7 +309,11 @@
   &__bg {
     position: absolute;
     inset: 0;
-    background: radial-gradient(ellipse at 50% 0%, rgba($color-gold, 0.05), transparent 60%);
+    background: radial-gradient(
+      ellipse at 50% 0%,
+      rgba($color-gold, 0.05),
+      transparent 60%
+    );
   }
 
   .section-title em {
@@ -331,6 +347,7 @@
   border: 1px solid $color-border;
   border-radius: $radius-md;
   transition: all $transition-luxury;
+  background: #fff;
 
   &:hover {
     border-color: rgba($color-gold, 0.4);

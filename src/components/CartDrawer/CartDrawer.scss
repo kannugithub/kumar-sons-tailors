@@ -142,7 +142,8 @@
   gap: $spacing-sm;
   align-items: center;
   padding: $spacing-sm;
-  background: $color-dark-2;
+  // background: $color-dark-2;
+  background: #fff;
   border: 1px solid $color-border;
   border-radius: $radius-md;
   transition: border-color $transition-base;
@@ -194,7 +195,8 @@
     gap: 0.5rem;
 
     button {
-      background: $color-dark-3;
+      // background: $color-dark-3;
+      background: #fff;
       color: $color-white;
       border: 1px solid $color-border;
       width: 24px;

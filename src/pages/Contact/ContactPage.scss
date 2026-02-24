@@ -1,5 +1,5 @@
-@import '../Services/ServicesPage.scss';
-@import '../Booking/BookingPage.scss';
+@import "../Services/ServicesPage.scss";
+@import "../Booking/BookingPage.scss";
 
 .contact-page {
   padding-top: 0;
@@ -123,7 +123,8 @@
 }
 
 .contact-form {
-  background: $color-dark-2;
+  // background: $color-dark-2;
+  background: #fff;
   border: 1px solid $color-border;
   border-radius: $radius-lg;
   padding: $spacing-xl;

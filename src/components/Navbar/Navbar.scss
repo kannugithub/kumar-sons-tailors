@@ -1,9 +1,262 @@
+// .navbar {
+//   position: fixed;
+//   top: 0;
+//   left: 0;
+//   right: 0;
+//   z-index: $z-nav;
+//   padding: 1.2rem $spacing-lg;
+//   transition: all $transition-luxury;
+//   display: flex;
+//   align-items: center;
+//   justify-content: space-between;
+
+//   &.scrolled {
+//     background: rgba($color-dark, 0.96);
+//     backdrop-filter: blur(20px);
+//     -webkit-backdrop-filter: blur(20px);
+//     box-shadow: $shadow-nav;
+//     padding: 0.8rem $spacing-lg;
+//     border-bottom: 1px solid $color-border;
+//   }
+
+//   &__logo {
+//     display: flex;
+//     align-items: center;
+//     gap: 0.75rem;
+//     text-decoration: none;
+//     z-index: 10;
+
+//     img {
+//       width: 54px;
+//       height: 54px;
+//       object-fit: contain;
+//       transition: transform $transition-luxury;
+
+//       &:hover {
+//         transform: scale(1.05);
+//       }
+//     }
+
+//     &-text {
+//       display: flex;
+//       flex-direction: column;
+//       line-height: 1;
+
+//       span:first-child {
+//         font-family: $font-accent;
+//         font-size: 1.1rem;
+//         font-weight: 600;
+//         letter-spacing: 0.15em;
+//         background: $gradient-gold;
+//         -webkit-background-clip: text;
+//         -webkit-text-fill-color: transparent;
+//         background-clip: text;
+//       }
+
+//       span:last-child {
+//         font-family: $font-body;
+//         font-size: 0.6rem;
+//         letter-spacing: 0.35em;
+//         text-transform: uppercase;
+//         color: $color-gray;
+//       }
+
+//       @media (max-width: $bp-md) {
+//         display: none;
+//       }
+//     }
+//   }
+
+//   &__nav {
+//     display: flex;
+//     align-items: center;
+//     gap: 0.25rem;
+
+//     @media (max-width: $bp-lg) {
+//       display: none;
+//     }
+//   }
+
+//   &__link {
+//     font-family: $font-accent;
+//     font-size: 0.72rem;
+//     letter-spacing: 0.2em;
+//     text-transform: uppercase;
+//     color: $color-gray-light;
+//     padding: 0.5rem 1rem;
+//     position: relative;
+//     transition: color $transition-base;
+
+//     &::after {
+//       content: "";
+//       position: absolute;
+//       bottom: 0;
+//       left: 50%;
+//       transform: translateX(-50%);
+//       width: 0;
+//       height: 1px;
+//       background: $gradient-gold;
+//       transition: width $transition-luxury;
+//     }
+
+//     &:hover,
+//     &.active {
+//       color: $color-gold;
+
+//       &::after {
+//         width: 60%;
+//       }
+//     }
+//   }
+
+//   &__actions {
+//     display: flex;
+//     align-items: center;
+//     gap: 0.75rem;
+
+//     @media (max-width: $bp-lg) {
+//       gap: 0.5rem;
+//     }
+//   }
+
+//   &__cart-btn {
+//     position: relative;
+//     background: transparent;
+//     border: 1px solid $color-border;
+//     color: $color-white;
+//     padding: 0.55rem 0.75rem;
+//     display: flex;
+//     align-items: center;
+//     gap: 0.4rem;
+//     font-family: $font-accent;
+//     font-size: 0.7rem;
+//     letter-spacing: 0.1em;
+//     transition: all $transition-base;
+//     border-radius: $radius-sm;
+
+//     &:hover {
+//       border-color: $color-gold;
+//       color: $color-gold;
+//     }
+
+//     .cart-count {
+//       position: absolute;
+//       top: -6px;
+//       right: -6px;
+//       background: $gradient-gold;
+//       color: $color-dark;
+//       width: 18px;
+//       height: 18px;
+//       border-radius: 50%;
+//       font-size: 0.6rem;
+//       font-weight: 700;
+//       display: flex;
+//       align-items: center;
+//       justify-content: center;
+//     }
+//   }
+
+//   &__book-btn {
+//     // @extend .btn;
+//     // @extend .btn-primary;
+//     padding: 0.6rem 1.4rem;
+//     font-size: 0.7rem;
+
+//     @media (max-width: $bp-md) {
+//       display: none;
+//     }
+//   }
+
+//   &__hamburger {
+//     display: none;
+//     flex-direction: column;
+//     gap: 5px;
+//     cursor: pointer;
+//     padding: 0.4rem;
+//     background: transparent;
+//     border: 1px solid $color-border;
+//     border-radius: $radius-sm;
+//     z-index: 10;
+
+//     @media (max-width: $bp-lg) {
+//       display: flex;
+//     }
+
+//     span {
+//       display: block;
+//       width: 22px;
+//       height: 1.5px;
+//       background: $color-white;
+//       transition: all $transition-base;
+//       transform-origin: center;
+//     }
+
+//     &.open {
+//       span:nth-child(1) {
+//         transform: translateY(6.5px) rotate(45deg);
+//       }
+//       span:nth-child(2) {
+//         opacity: 0;
+//         transform: scaleX(0);
+//       }
+//       span:nth-child(3) {
+//         transform: translateY(-6.5px) rotate(-45deg);
+//       }
+//     }
+//   }
+
+//   &__mobile-menu {
+//     position: fixed;
+//     inset: 0;
+//     background: rgba($color-dark, 0.98);
+//     backdrop-filter: blur(20px);
+//     z-index: 999;
+//     display: flex;
+//     flex-direction: column;
+//     align-items: center;
+//     justify-content: center;
+//     gap: $spacing-md;
+//     opacity: 0;
+//     pointer-events: none;
+//     transition: opacity $transition-luxury;
+
+//     &.open {
+//       opacity: 1;
+//       pointer-events: all;
+//     }
+
+//     a {
+//       font-family: $font-heading;
+//       font-size: 2rem;
+//       font-style: italic;
+//       color: $color-white;
+//       transition: color $transition-base;
+//       letter-spacing: 0.05em;
+
+//       &:hover {
+//         color: $color-gold;
+//       }
+//     }
+
+//     .mobile-divider {
+//       width: 40px;
+//       height: 1px;
+//       background: $gradient-gold;
+//       margin: 0.5rem 0;
+//     }
+
+//     .mobile-cta {
+//       margin-top: $spacing-md;
+//     }
+//   }
+// }
+
 .navbar {
   position: fixed;
   top: 0;
   left: 0;
   right: 0;
-  z-index: $z-nav;
+  z-index: $z-nav; // 1000
   padding: 1.2rem $spacing-lg;
   transition: all $transition-luxury;
   display: flex;
@@ -19,12 +272,31 @@
     border-bottom: 1px solid $color-border;
   }
 
+  // When mobile menu is open: kill the navbar chrome so it
+  // doesn't bleed through the fullscreen overlay
+  &.menu-open {
+    background: transparent !important;
+    box-shadow: none !important;
+    border-bottom: none !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+
+    .navbar__logo,
+    .navbar__nav,
+    .navbar__cart-btn,
+    .navbar__book-btn {
+      opacity: 0;
+      pointer-events: none;
+    }
+  }
+
+  // ── Logo ──────────────────────────────────────────
   &__logo {
     display: flex;
     align-items: center;
     gap: 0.75rem;
     text-decoration: none;
-    z-index: 10;
+    transition: opacity $transition-luxury;
 
     img {
       width: 54px;
@@ -67,10 +339,12 @@
     }
   }
 
+  // ── Desktop Nav ────────────────────────────────────
   &__nav {
     display: flex;
     align-items: center;
     gap: 0.25rem;
+    transition: opacity $transition-luxury;
 
     @media (max-width: $bp-lg) {
       display: none;
@@ -82,7 +356,8 @@
     font-size: 0.72rem;
     letter-spacing: 0.2em;
     text-transform: uppercase;
-    color: $color-gray-light;
+    // color: $color-gray-light;
+    color: #939292;
     padding: 0.5rem 1rem;
     position: relative;
     transition: color $transition-base;
@@ -109,6 +384,7 @@
     }
   }
 
+  // ── Actions row ────────────────────────────────────
   &__actions {
     display: flex;
     align-items: center;
@@ -123,7 +399,8 @@
     position: relative;
     background: transparent;
     border: 1px solid $color-border;
-    color: $color-white;
+    // color: $color-white;
+    color: #939292;
     padding: 0.55rem 0.75rem;
     display: flex;
     align-items: center;
@@ -161,12 +438,18 @@
     // @extend .btn-primary;
     padding: 0.6rem 1.4rem;
     font-size: 0.7rem;
+    transition: opacity $transition-luxury;
+    background-color: $color-primary;
 
     @media (max-width: $bp-md) {
       display: none;
     }
   }
 
+  // ── Hamburger ──────────────────────────────────────
+  // Needs to sit ABOVE the mobile-menu overlay so it is always tappable.
+  // position: relative + very high z-index ensures it beats all siblings
+  // within the navbar stacking context.
   &__hamburger {
     display: none;
     flex-direction: column;
@@ -176,7 +459,8 @@
     background: transparent;
     border: 1px solid $color-border;
     border-radius: $radius-sm;
-    z-index: 10;
+    position: relative;
+    z-index: 9999; // beats mobile-menu inside navbar stacking context
 
     @media (max-width: $bp-lg) {
       display: flex;
@@ -192,6 +476,12 @@
     }
 
     &.open {
+      border-color: rgba($color-gold, 0.5);
+
+      span {
+        background: $color-gold;
+      }
+
       span:nth-child(1) {
         transform: translateY(6.5px) rotate(45deg);
       }
@@ -205,35 +495,47 @@
     }
   }
 
+  // ── Mobile fullscreen overlay ──────────────────────
+  // position: fixed removes this from the navbar stacking context
+  // and places it directly in the root stacking context at z-index 1010,
+  // sitting above the navbar (1000). The hamburger inside the navbar
+  // stacking context renders on top because the navbar itself (1000)
+  // plus the hamburger's relative z-index (9999) means it paints last.
   &__mobile-menu {
     position: fixed;
     inset: 0;
-    background: rgba($color-dark, 0.98);
-    backdrop-filter: blur(20px);
-    z-index: 8;
+    background: rgba($color-dark, 0.99);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    z-index: $z-nav + 10; // 1010
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     gap: $spacing-md;
     opacity: 0;
+    transform: translateY(10px);
     pointer-events: none;
-    transition: opacity $transition-luxury;
+    transition:
+      opacity $transition-luxury,
+      transform $transition-luxury;
 
     &.open {
       opacity: 1;
+      transform: translateY(0);
       pointer-events: all;
     }
 
     a {
       font-family: $font-heading;
-      font-size: 2rem;
+      font-size: clamp(1.8rem, 6vw, 2.4rem);
       font-style: italic;
       color: $color-white;
       transition: color $transition-base;
       letter-spacing: 0.05em;
 
-      &:hover {
+      &:hover,
+      &.active {
         color: $color-gold;
       }
     }

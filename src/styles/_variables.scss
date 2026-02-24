@@ -4,7 +4,7 @@
 
 // Primary Color Palette
 $color-black: #0a0a0a;
-$color-dark: #111111;
+$color-dark: #f3f3f3;
 $color-dark-2: #1a1a1a;
 $color-dark-3: #222222;
 $color-charcoal: #2d2d2d;
@@ -23,12 +23,12 @@ $color-blue-bright: #3468c0;
 $color-blue-dark: #0d1f3d;
 
 // Neutral Palette
-$color-white: #ffffff;
+$color-white: #000000;
 $color-cream: #f8f4ec;
 $color-cream-dark: #e8e0d0;
 $color-light-gray: #f0ebe3;
 $color-gray: #888888;
-$color-gray-light: #cccccc;
+$color-gray-light: #000000;
 $color-gray-dark: #555555;
 
 // Semantic Colors
@@ -48,10 +48,10 @@ $color-border: rgba($color-gold, 0.2);
 $color-border-hover: rgba($color-gold, 0.6);
 
 // Typography
-$font-heading: 'Playfair Display', Georgia, serif;
-$font-subheading: 'Cormorant Garamond', 'Times New Roman', serif;
-$font-body: 'Jost', 'Segoe UI', sans-serif;
-$font-accent: 'Cinzel', 'Times New Roman', serif;
+$font-heading: "Playfair Display", Georgia, serif;
+$font-subheading: "Cormorant Garamond", "Times New Roman", serif;
+$font-body: "Jost", "Segoe UI", sans-serif;
+$font-accent: "Cinzel", "Times New Roman", serif;
 
 // Spacing
 $spacing-xs: 0.5rem;
@@ -82,10 +82,23 @@ $shadow-card: 0 8px 32px rgba(0, 0, 0, 0.4);
 $shadow-nav: 0 2px 20px rgba(0, 0, 0, 0.8);
 
 // Gradients (as variables for reuse)
-$gradient-gold: linear-gradient(135deg, $color-gold-dark, $color-gold-bright, $color-gold-dark);
+$gradient-gold: linear-gradient(
+  135deg,
+  $color-gold-dark,
+  $color-gold-bright,
+  $color-gold-dark
+);
 $gradient-dark: linear-gradient(135deg, $color-black, $color-dark-2);
-$gradient-hero: linear-gradient(to bottom, rgba($color-black, 0.6), rgba($color-black, 0.85));
-$gradient-card: linear-gradient(to bottom, transparent 40%, rgba($color-black, 0.95));
+$gradient-hero: linear-gradient(
+  to bottom,
+  rgba($color-black, 0.6),
+  rgba($color-black, 0.85)
+);
+$gradient-card: linear-gradient(
+  to bottom,
+  transparent 40%,
+  rgba($color-black, 0.95)
+);
 
 // Border Radius
 $radius-sm: 4px;

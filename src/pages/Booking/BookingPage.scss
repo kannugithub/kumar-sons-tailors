@@ -1,7 +1,7 @@
-@import '../Services/ServicesPage.scss';
+@import "../Services//ServicesPage.scss";
 
 .booking-page {
-  padding-top: 0;
+  padding: 8rem 0;
 }
 
 .booking-container {
@@ -13,6 +13,7 @@
   grid-template-columns: 1fr 1.4fr;
   gap: $spacing-2xl;
   align-items: start;
+  padding-top: 8rem;
 
   @media (max-width: $bp-lg) {
     grid-template-columns: 1fr;
@@ -71,7 +72,8 @@
   padding: $spacing-md;
   border: 1px solid $color-border;
   border-radius: $radius-md;
-  background: $color-dark-2;
+  // background: $color-dark-2;
+  background: #fff;
 
   h4 {
     font-family: $font-accent;
@@ -113,7 +115,8 @@
 }
 
 .booking-form {
-  background: $color-dark-2;
+  // background: $color-dark-2;
+  background: #fff;
   border: 1px solid $color-border;
   border-radius: $radius-lg;
   padding: $spacing-xl;
@@ -156,8 +159,11 @@
     gap: 0.4rem;
   }
 
-  input, select, textarea {
-    background: $color-dark-3;
+  input,
+  select,
+  textarea {
+    // background: $color-dark-3;
+    background: #fff;
     border: 1px solid $color-border;
     border-radius: $radius-sm;
     color: $color-white;
